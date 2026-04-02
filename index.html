@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo de Adivinhe os Numeros</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Voce consegur adivinhar o numero ?</h1>
+            <p>Digite um numero de 0 a 10 e lhe direi se é um numero alto ou baixo</p>
+        </header>
+        <section>
+            <div class="input-wrapper">
+                <input type="text" id="numberValue" class="inputNumber" required name="Number">
+            </div>
+            <button onclick="guessNumber()">Adivinhar</button>
+            <div>
+                <p id="result"></p>
+            </div>
+        </section>
+    </main>
+    <script src="Script/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: url(/assets/background.png) no-repeat center/cover;
+    display: grid;
+    place-content: center;
+}
+
+main{
+    height: 400px;
+    background-color: rgb(22, 22, 22);
+    padding: 20px 40px;
+    border-radius: 32px;
+    & header{
+        h1{
+        font-size: 3rem;
+        color: aliceblue;
+     }
+     p{
+        padding: 16px 0;
+        font-size: 20px;
+        color: aliceblue;
+     }
+    }
+
+    & section{
+        margin-top: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        & .input-wrapper{
+            width: 400px;
+        }
+
+        & .inputNumber{
+            all: unset;
+            width: 100%;
+            padding: 12px 10px;
+            border-radius: 12px;
+            background-color: aliceblue;
+        }
+
+        & button{
+            all: unset;
+            margin-block: 28px;
+            background-color: aliceblue;
+            padding: 18px 60px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+
+        & div p{
+            font-size: 32px;
+            color: antiquewhite;
+        }
+    }
+}
